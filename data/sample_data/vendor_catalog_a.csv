@@ -1,0 +1,23 @@
+vendor_name,product_category,product_subcategory,product_description,catalog_number,list_price,contract_price,clinical_equivalency_group,fda_class,material
+Alternative Vendor A,Hip,Primary Cemented,Cemented Acetabular Cup - All Poly,UNK-8082-21,3500.00,2625.00,PRIMARY_HIP_CEMENTED_CUP,Class III,Titanium Alloy
+Alternative Vendor A,Hip,Primary Cementless,Cementless Femoral Stem - Proximal Porous,UNK-7002-91,8150.00,6112.50,PRIMARY_HIP_CEMENTLESS_STEM,Class III,Cobalt Chrome
+Alternative Vendor A,Hip,Primary Cementless,Cementless Acetabular Shell - Porous Titanium,UNK-0664-18,5500.00,4125.00,PRIMARY_HIP_CEMENTLESS_SHELL,Class III,Cobalt Chrome
+Alternative Vendor A,Hip,Revision,Revision Femoral Stem - Extensively Porous,UNK-5561-37,10750.00,8062.50,REVISION_HIP_STEM,Class III,Cobalt Chrome
+Alternative Vendor A,Knee,Primary CR,CR Knee Femoral Component - Cemented,UNK-4298-44,4650.00,3487.50,CR_KNEE_FEMORAL,Class III,Titanium
+Alternative Vendor A,Knee,Primary CR,CR Knee Tibial Baseplate - Cemented,UNK-7887-53,4000.00,3000.00,CR_KNEE_TIBIAL,Class III,Titanium
+Alternative Vendor A,Knee,Primary PS,PS Knee Femoral Component - Cemented,UNK-6434-82,5200.00,3900.00,PS_KNEE_FEMORAL,Class III,Cobalt Chrome
+Alternative Vendor A,Knee,Revision,Revision Knee Femoral Component - Rotating Hinge,UNK-4695-16,9500.00,7125.00,REVISION_KNEE_FEMORAL,Class III,UHMWPE
+Alternative Vendor A,Knee,Unicompartmental,Unicompartmental Knee System - Medial,UNK-7203-68,4800.00,3600.00,UNICOMPARTMENTAL_KNEE_MEDIAL,Class III,UHMWPE
+Alternative Vendor A,Spine,Cervical Plate,Anterior Cervical Plate System - 2 Level,UNK-6419-66,3000.00,2250.00,CERVICAL_PLATE_ANTERIOR_2LEVEL,Class II,Titanium
+Alternative Vendor A,Spine,Pedicle Screw System,Thoracolumbar Pedicle Screw System - Per Level,UNK-8402-35,5250.00,3937.50,PEDICLE_SCREW_THORACOLUMBAR,Class II,PEEK
+Alternative Vendor A,Trauma,Femoral Nail,Intramedullary Nail - Femoral Antegrade,UNK-8300-21,2950.00,2212.50,FEMORAL_NAIL_ANTEGRADE,Class II,Titanium
+Alternative Vendor A,Trauma,Tibial Nail,Intramedullary Nail - Tibial,UNK-5277-20,2700.00,2025.00,TIBIAL_NAIL,Class II,Titanium
+Alternative Vendor A,Trauma,Humeral Nail,Intramedullary Nail - Humeral,UNK-4122-31,2350.00,1762.50,HUMERAL_NAIL,Class II,Carbon Fiber
+Alternative Vendor A,Trauma,Locking Plate,Locking Plate System - Distal Radius,UNK-9395-49,1550.00,1162.50,LOCKING_PLATE_DISTAL_RADIUS,Class II,Carbon Fiber
+Alternative Vendor A,Trauma,Cannulated Screws,Cannulated Screw System - 7.0mm Set,UNK-8694-64,1100.00,825.00,CANNULATED_SCREW_7MM,Class II,Stainless Steel
+Alternative Vendor A,Trauma,External Fixator,External Fixator System - Large Fragment,UNK-7611-22,2250.00,1687.50,EXTERNAL_FIXATOR_LARGE,Class II,Carbon Fiber
+Alternative Vendor A,Orthopedic,Specialty,Specialty Item 1017,ALT-SPEC-318,2907.23,1224.64,SPECIALTY_4,Class II,Various
+Alternative Vendor A,Orthopedic,Specialty,Specialty Item 9510,ALT-SPEC-796,2780.27,825.80,SPECIALTY_6,Class II,Various
+Alternative Vendor A,Orthopedic,Specialty,Specialty Item 2975,ALT-SPEC-980,2689.26,1222.96,SPECIALTY_2,Class II,Various
+Alternative Vendor A,Orthopedic,Specialty,Specialty Item 4751,ALT-SPEC-492,1357.32,3379.06,SPECIALTY_2,Class II,Various
+Alternative Vendor A,Orthopedic,Specialty,Specialty Item 6133,ALT-SPEC-476,4523.96,1238.81,SPECIALTY_3,Class II,Various
