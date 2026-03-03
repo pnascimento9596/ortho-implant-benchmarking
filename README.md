@@ -201,3 +201,7 @@ MIT License - see [LICENSE](LICENSE) file for details.
 Healthcare procurement analyst with $10M+ in documented orthopedic implant savings.
 
 [LinkedIn](https://www.linkedin.com/in/paulo-nascimento)
+
+---
+
+> For the unified clinical engineering intelligence platform that incorporates and extends this analysis, see [CEIntel](https://github.com/pnascimento9596/ceintel) · [Live Demo](https://ceintel-rfp.streamlit.app)
